@@ -1,14 +1,20 @@
 ---
-titulo: "Medo de errar:"
-titulo_italico: "por que paralisamos diante da incerteza?"
-data: "2026-10-17"
-categoria: "reflexões"
-resumo: "Você nunca será livre enquanto tiver medo de dançar com as possibilidades."
-capa: "/img/capa-medo-de-errar.jpg"
-capa_alt: "Ilustração de uma bailarina equilibrada sobre linhas vermelhas, com a palavra Dance"
-imagem_compartilhamento: "/img/og-medo-de-errar.jpg"
-descricao: "Medo de errar, necessidade de controle e o peso de planejar tudo: um texto da psicóloga Anna Luiza Ecard Eyng sobre liberdade, risco e o que nos paralisa."
-fechamento: "Às vezes a terapia é um lugar de perguntas, mais do que de respostas. Se essas perguntas te tocaram, a análise pode ser um espaço para pensar sobre elas."
+titulo: 'Medo de errar:'
+titulo_italico: por que paralisamos diante da incerteza?
+data: '2026-10-17'
+categoria: reflexões
+resumo: Você nunca será livre enquanto tiver medo de dançar com as possibilidades.
+capa: /img/blog/medo-de-errar-capa-mxgghyrn.webp
+capa_alt: >-
+  Ilustração de uma bailarina equilibrada sobre linhas vermelhas, com a palavra
+  Dance
+imagem_compartilhamento: /img/og-medo-de-errar.jpg
+descricao: >-
+  Medo de errar, necessidade de controle e o peso de planejar tudo: um texto da
+  psicóloga Anna Luiza Ecard Eyng sobre liberdade, risco e o que nos paralisa.
+fechamento: >-
+  Às vezes a terapia é um lugar de perguntas, mais do que de respostas. Se essas
+  perguntas te tocaram, a análise pode ser um espaço para pensar sobre elas.
 rascunho: false
 ---
 
