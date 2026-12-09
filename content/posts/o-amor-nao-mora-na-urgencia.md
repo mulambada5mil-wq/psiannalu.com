@@ -16,7 +16,7 @@ descricao: >-
   Uma reflexão psicanalítica sobre a urgência de amar e ser amado, a fome
   afetiva e a dificuldade de respeitar o próprio tempo nos relacionamentos.
   Entenda como r
-rascunho: false
+rascunho: true
 ---
 
 > O amor não mora na urgência. 
