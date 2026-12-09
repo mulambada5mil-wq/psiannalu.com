@@ -107,7 +107,7 @@ Muitas vezes, são as frustrações e os desencontros que nos prendem a roteiros
 
 Isso também significa reconhecer que o outro não existe apenas para corresponder às nossas expectativas, assim como nós não precisamos desaparecer para caber nas dele. Existe uma diferença real entre construir um vínculo e tentar moldar alguém para que ele nunca nos frustre. O amor não elimina as diferenças, tampouco resolve todas as faltas. Mas pode oferecer um espaço em que elas não precisem ser escondidas ou, onde você não precise constantemente se transformar e parecer com outra pessoa.
 
-Construir esse terreno mais seguro — onde caiba o que se mostra e o que se resguarda, onde as defesas não precisem ficar armadas o tempo inteiro — é quase como puxar sempre uma cadeira extra à mesa para a vulnerabilidade. Não para ficar refém dela, mas para que o vínculo tenha onde se firmar, sem sufocar quem está dentro. Onde você possa ser você mesmo. E o outro também. E construir uma habitação no espaço entre. 
+Construir esse terreno mais seguro — onde caiba o que se mostra e o que se resguarda, onde as defesas não precisem ficar armadas o tempo inteiro — é quase como puxar sempre uma cadeira extra à mesa para a vulnerabilidade. Não para ficar refém dela, mas para que o vínculo tenha onde se firmar, sem sufocar quem está dentro. Onde você possa ser você mesmo. E o outro também. 
 
 ### O amor se dá na escuta
 
