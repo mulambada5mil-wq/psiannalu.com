@@ -44,10 +44,8 @@ Na escuta psicanalítica, essa pressa pode falar de uma fome antiga, de uma ang�
 
 No livro *O amor não mora na urgência do Outro*, Luana Carvalho fala sobre essa sensação de “ser intensa”, amar demais, enquanto parece estar vazia. E talvez exista algo importante nessa contradição: como podemos sentir tanto e, ao mesmo tempo, experimentar tamanha falta?
 
----
 
-### A urgência que engole e o que fica para depois
-
+### A urgência me engole, e eu fico pra depois
 Quando alguém chega com uma urgência muito grande, pode acontecer de um dos lados ser engolido pelo ritmo do outro — ou de ambos se apressarem tanto que o encontro real nem chega a acontecer. Há uma diferença entre desejar alguém e investir nesse desejo, e ser tomado por um impulso que não tolera a espera, nem a falta.
 
 Na clínica, não é raro escutar relatos de quem se doa rápido demais, quer resolver tudo já, quer garantir o afeto antes que ele escape. E, nesse mesmo movimento, vai ficando para depois. A pressa, nesse caso, não garante o amor e, muitas vezes, funciona como defesa. Apressar o outro ou apressar-se a si mesmo pode ser um jeito de não encarar a incerteza, a distância ou o fato de que nenhum vínculo oferece garantia absoluta.
@@ -56,19 +54,17 @@ Também existe a urgência que vem do outro e invade. Quando a demanda do outro 
 
 É como se, pouco a pouco, aprendêssemos a reconhecer com mais facilidade aquilo que o outro precisa do que aquilo que nós mesmos sentimos. A vontade alheia ganha nome, urgência e prioridade, enquanto a nossa permanece em algum lugar difícil de alcançar.
 
-É justamente aí que costuma aparecer uma contradição silenciosa: acolhemos a dor com familiaridade e damos a ela morada fácil, como se fosse tudo o que nos sobra, enquanto o amor parece um território distante demais, quase proibido até de ser sonhado.
+É justamente aí que costuma aparecer uma contradição silenciosa: acolhemos a dor com familiaridade e damos a ela morada fácil, como se ela fosse parte do amor. E, muitas vezes, ela se torna tudo o que nos sobra, enquanto o amor parece um território distante demais, quase proibido até de ser sonhado.
 
 Muitas vezes, entendemos tão pouco das nossas próprias urgências que passamos a acreditar que qualquer pedido alheio é mais importante do que aquilo que pulsa em nós. Cedemos mais do que firmamos compromisso com nós mesmos, atendemos a tudo e deixamos que novas feridas se abram por dentro na tentativa urgente de estancar as feridas do outro. Até perceber que tocar no que nos dói é, na verdade, o ponto de partida para começar a sustentar o próprio desejo.
 
-Nas palavras de Luana: “Não acredito no amor que não se aprofunda nas feridas.”
+Nas palavras da autora Luana: “Não acredito no amor que não se aprofunda nas feridas.”
 
 É preciso dar espaço para o que dói dentro dos vínculos. Dar espaço para as nossas complexidades e para as do outro, que eventualmente vão se chocar. Afinal, não existe encontro verdadeiro sem que alguma coisa de nós também seja colocada em questão. Amar não é encontrar alguém que nunca toque nas nossas feridas, mas construir uma relação em que elas possam ser reconhecidas sem que precisemos nos abandonar para continuar ali.
 
----
-
 ### Entre a fome e o tempo do amor
 
-"Eu tenho pressa, e fome." Essa contradição diz muito sobre o que se passa quando confundimos necessidade imediata com possibilidade de vínculo.
+"Eu tenho pressa, e fome." Essa frase diz muito sobre o que se passa quando confundimos necessidade imediata com possibilidade de vínculo.
 
 A fome dói no corpo, aperta, exige algo agora para aliviar o mal-estar. Quando o afeto é vivido sob a lógica da pressa, o outro facilmente vira um objeto que precisa responder de imediato — seja para acalmar uma insegurança, seja para provar que somos dignos de amor, seja para compensar anos em que sentimos que ficamos esperando.
 
@@ -78,15 +74,14 @@ Só que o amor, naquilo que ele tem de construção e de alteridade, não se sub
 
 Isso não significa romantizar a demora nem justificar quem mantém o outro numa espera infinita sem reciprocidade. Há, sim, relações em que o "depois" é só adiamento. A questão é distinguir o que é o tempo necessário para que um vínculo se constitua daquilo que é apenas falta de abertura, ambivalência ou desencontro.
 
-Mas, para isso, também é preciso observar como esse desejo de ser amada aparece. O que esperamos encontrar no outro? Que tipo de amor estamos buscando? E, principalmente, será que conseguimos reconhecer o amor quando ele se apresenta de uma forma diferente daquela que imaginamos?
+Mas, para isso, também é preciso observar como esse desejo de ser amado aparece. O que esperamos encontrar no outro? Que tipo de amor estamos buscando? E, principalmente, será que conseguimos reconhecer o amor quando ele se apresenta de uma forma diferente daquela que imaginamos?
 
-Ninguém vai te amar exatamente do jeito como você quer ser amado(a). Essa tarefa já é sua: conhecer os próprios desejos, reconhecer suas necessidades e aprender a identificar o que faz você se sentir amada. Não para deixar de esperar algo do outro, mas para não colocar inteiramente nas mãos dele a responsabilidade de traduzir aquilo que você mesmo ainda não conseguiu compreender.
+Ninguém vai te amar exatamente do jeito como você quer ser amado(a). Essa tarefa já é sua: conhecer os próprios desejos, reconhecer suas necessidades e aprender a identificar o que faz você se sentir amado. Não para deixar de esperar algo do outro, mas para não colocar inteiramente nas mãos dele a responsabilidade de traduzir aquilo que você mesmo ainda não conseguiu compreender.
 
 “E foi importante entender como e quando me sinto amada para aprender a reconhecer quando e como o outro me ama. Ou não.” — Luana Carvalho.
 
-Há uma diferença importante entre esperar que o outro adivinhe aquilo que precisamos e conseguir comunicar o que nos faz bem. Assim como entre exigir que alguém preencha todas as nossas faltas e permitir que alguém compartilhe da nossa vida sem precisar ocupar todos os espaços dela.
+Há uma grande diferença entre esperar que o outro adivinhe aquilo que precisamos e conseguir comunicar o que nos faz bem. Assim como entre exigir que alguém preencha todas as nossas faltas e permitir que alguém compartilhe da nossa vida sem precisar ocupar todos os espaços dela.
 
----
 
 ### "Me ama depressa, mas não tão rápido"
 
@@ -102,25 +97,21 @@ E essa fome não vai passar. O que sustentaria o amor se não a ânsia de amar e
 
 Talvez a questão não seja deixar de sentir esse desejo, nem aprender a não precisar de ninguém. Mas encontrar outras formas de se relacionar com aquilo que nos falta, sem transformar o outro na única possibilidade de saciá-la. Você tem se dado o amor que precisa?
 
----
-
 ### Um chão seguro para pisar
 
-Talvez o amor ganhe outro sentido quando deixa de ser uma corrida contra o relógio e passa a se parecer com casa: um espaço onde seja possível existir por inteiro, nesse vaivém tão humano entre o que nos ilumina e o que nos sangra. Estar ali sem precisar esconder o que ainda dói ou fingir que não se erra, podendo reconhecer os próprios excessos, os próprios erros e acertos, sem que um tropeço ou uma falha vire sentença definitiva sobre quem somos.
+Talvez o amor ganhe outro sentido quando deixa de ser uma corrida contra o relógio e passa a se parecer com casa: um espaço onde seja possível existir por inteiro, nesse vaivém tão humano entre o que "nos ilumina e o que nos sangra". Estar ali sem precisar esconder o que ainda dói ou fingir que não se erra, podendo reconhecer os próprios excessos, os próprios erros e acertos, sem que um tropeço ou uma falha vire sentença definitiva sobre quem somos.
 
 E talvez seja justamente isso que tanto procuramos quando temos pressa: a possibilidade de encontrar um lugar em que não precisemos estar constantemente provando que merecemos ficar. Um lugar onde o afeto não dependa de acertar sempre, de corresponder a todas as expectativas ou de antecipar cada necessidade do outro. Um lugar também que não nos fere constantemente.
 
 Muitas vezes, são as frustrações e os desencontros que nos prendem a roteiros idealizados do que deveríamos ser ou do que o outro precisaria ser e entregar — como se os afetos obedecessem a uma conta exata, fechada, livre de atrito. Só que o encontro real não funciona como uma equação matemática. Amar passa mais por uma disponibilidade honesta para sustentar o que está gasto, ferido ou mal resolvido em nós e no outro, sem exigir uma versão polida e resinada de ninguém.
 
-Isso também significa reconhecer que o outro não existe apenas para corresponder às nossas expectativas, assim como nós não precisamos desaparecer para caber nas dele. Existe uma diferença entre construir um vínculo e tentar moldar alguém para que ele nunca nos frustre. O amor não elimina as diferenças, tampouco resolve todas as faltas. Mas pode oferecer um espaço em que elas não precisem ser escondidas ou, onde você precise constantemente se transformar e parecer com outra pessoa.
+Isso também significa reconhecer que o outro não existe apenas para corresponder às nossas expectativas, assim como nós não precisamos desaparecer para caber nas dele. Existe uma diferença real entre construir um vínculo e tentar moldar alguém para que ele nunca nos frustre. O amor não elimina as diferenças, tampouco resolve todas as faltas. Mas pode oferecer um espaço em que elas não precisem ser escondidas ou, onde você não precise constantemente se transformar e parecer com outra pessoa.
 
-Construir esse terreno mais seguro — onde caiba o que se mostra e o que se resguarda, onde as defesas não precisem ficar armadas o tempo inteiro — é quase como abrir uma cadeira à mesa para a vulnerabilidade. Não para ficar refém dela, mas para que o vínculo tenha onde respirar sem sufocar quem está dentro. Onde você possa ser você mesmo.
-
----
+Construir esse terreno mais seguro — onde caiba o que se mostra e o que se resguarda, onde as defesas não precisem ficar armadas o tempo inteiro — é quase como puxar sempre uma cadeira extra à mesa para a vulnerabilidade. Não para ficar refém dela, mas para que o vínculo tenha onde se firmar, sem sufocar quem está dentro. Onde você possa ser você mesmo. E o outro também. E construir uma habitação no espaço entre. 
 
 ### O amor se dá na escuta
 
-No fim desse percurso, a urgência muda de lugar. Ela deixa de ser a pressa de arrancar do outro o que falta ou de correr atrás de uma resposta imediata para virar um chamado mais íntimo: "É urgente, me dê tempo. Preciso me amar."
+No fim desse percurso, proponho pensar a urgência de um lugar diferente. No qual ela deixa de ser a pressa de arrancar do outro o que falta ou de correr atrás de uma resposta imediata para virar um chamado mais íntimo: "É urgente, me dê tempo. Preciso me amar."
 
 Amar a si mesmo, na perspectiva da psicanálise, não é um estado de autossuficiência perfeita em que não precisamos mais de ninguém. É, antes, a possibilidade de dar espaço ao que se sente, de sustentar a própria falta sem se dilacerar por ela e de não se deixar engolir pela pressa alheia — nem pela própria angústia — só para não ficar só.
 
